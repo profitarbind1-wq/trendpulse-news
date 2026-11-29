@@ -3,124 +3,124 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://trendpulse-live.web.app/</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>always</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/about.html</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/privacy.html</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/contact.html</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=trending</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=world</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=politics</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=business</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=share-market</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=finance</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=entertainment</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=sports</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=tech</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=education</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=competition</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trendpulse-live.web.app/?category=motivational</loc>
-    <lastmod>2026-11-29T14:45:44Z</lastmod>
+    <lastmod>2026-11-29T22:21:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=trending-0-916687</loc>
+    <loc>https://trendpulse-live.web.app/?news=trending-0-105003</loc>
     <news:news>
       <news:publication>
-        <news:name>NPR</news:name>
+        <news:name>The New York Times</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T09:38:16Z</news:publication_date>
-      <news:title>Spaniards vote in contentious election that could see far-right gains</news:title>
+      <news:publication_date>2026-11-29T22:10:25Z</news:publication_date>
+      <news:title>Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=world-0-711716</loc>
+    <loc>https://trendpulse-live.web.app/?news=world-0-881708</loc>
     <news:news>
       <news:publication>
-        <news:name>DW.com</news:name>
+        <news:name>EL PAÍS English</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T14:26:15Z</news:publication_date>
-      <news:title>Spain goes to the polls as right-wing bloc eyes victory</news:title>
+      <news:publication_date>2026-11-29T20:37:45Z</news:publication_date>
+      <news:title>Right-wing bloc projected to secure majority in Spain election with 178 seats</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=politics-0-525077</loc>
+    <loc>https://trendpulse-live.web.app/?news=politics-0-905324</loc>
     <news:news>
       <news:publication>
         <news:name>The Hill</news:name>
@@ -131,18 +131,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=business-0-774720</loc>
+    <loc>https://trendpulse-live.web.app/?news=business-0-869650</loc>
     <news:news>
       <news:publication>
-        <news:name>AP News</news:name>
+        <news:name>The Washington Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T22:32:00Z</news:publication_date>
-      <news:title>US shoppers spent billions on Black Friday while seeking wide-ranging deals</news:title>
+      <news:publication_date>2026-11-29T21:39:41Z</news:publication_date>
+      <news:title>Black Friday online spending climbs to $13.1 billion, data shows</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=share-market-0-583258</loc>
+    <loc>https://trendpulse-live.web.app/?news=share-market-0-344041</loc>
     <news:news>
       <news:publication>
         <news:name>BBC</news:name>
@@ -153,128 +153,128 @@
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=finance-0-926914</loc>
+    <loc>https://trendpulse-live.web.app/?news=finance-0-585210</loc>
     <news:news>
       <news:publication>
-        <news:name>Investopedia</news:name>
+        <news:name>U.S. Bank</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-27T14:41:00Z</news:publication_date>
-      <news:title>New Fed Data Reveals the Typical Net Worth of Americans Ages 65 to 74. How Do You Compare?</news:title>
+      <news:publication_date>2026-10-01T07:00:00Z</news:publication_date>
+      <news:title>Q4 2026 investment outlook: Strong earnings meet higher rates, midterms and energy risk</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=entertainment-0-398465</loc>
+    <loc>https://trendpulse-live.web.app/?news=entertainment-0-937765</loc>
     <news:news>
       <news:publication>
-        <news:name>The New York Times</news:name>
+        <news:name>The Washington Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T13:54:00Z</news:publication_date>
-      <news:title>Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85</news:title>
+      <news:publication_date>2026-11-29T21:06:17Z</news:publication_date>
+      <news:title>Mike Love, a Beach Boys founder who kept surf vibes alive for decades, dies at 85</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=sports-0-131490</loc>
+    <loc>https://trendpulse-live.web.app/?news=sports-0-925213</loc>
     <news:news>
       <news:publication>
-        <news:name>The New York Times</news:name>
+        <news:name>Yahoo Sports</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T14:18:30Z</news:publication_date>
-      <news:title>Is UCLA out of the Playoff? Did USC make its own case? Trojans pummel Bruins in Rose Bowl</news:title>
+      <news:publication_date>2026-11-29T22:04:36Z</news:publication_date>
+      <news:title>Giants erase 10-point deficit to beat Colts, thwarting Anthony Richardson Sr.&#x27;s solid effort</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=tech-0-864626</loc>
+    <loc>https://trendpulse-live.web.app/?news=tech-0-614579</loc>
     <news:news>
       <news:publication>
-        <news:name>Forbes</news:name>
+        <news:name>CNN</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T18:49:28Z</news:publication_date>
-      <news:title>Galaxy S27 Release Date: Hidden Features Reveal iPhone-Style Changes</news:title>
+      <news:publication_date>2026-11-29T22:10:00Z</news:publication_date>
+      <news:title>Cyber Monday savings just landed on new AirTags, AirPods, Macs and iPads</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=education-0-829642</loc>
+    <loc>https://trendpulse-live.web.app/?news=education-0-100271</loc>
     <news:news>
       <news:publication>
-        <news:name>Shiksha.com</news:name>
+        <news:name>Education Times</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-04T07:00:00Z</news:publication_date>
-      <news:title>UPSC NDA Admit Card 2026 OUT @upsc.gov.in; Get Direct Hall Ticket Download Link Here</news:title>
+      <news:publication_date>2026-11-11T08:00:00Z</news:publication_date>
+      <news:title>UPSC ESE 2027 exam schedule released, check complete schedule here</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=competition-0-826528</loc>
+    <loc>https://trendpulse-live.web.app/?news=competition-0-793752</loc>
     <news:news>
       <news:publication>
-        <news:name>Shiksha.com</news:name>
+        <news:name>Education Times</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-18T08:00:00Z</news:publication_date>
-      <news:title>Highest Paying Government Jobs After BSc: Check Salary &amp; Exams</news:title>
+      <news:publication_date>2026-11-17T08:00:00Z</news:publication_date>
+      <news:title>West Bengal government jobs 2026: No exam fees, two-year age relaxation and Rs 50,000 aid for girl students as CM Suvendu Adhikari targets 1 lakh jobs</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=motivational-0-150071</loc>
+    <loc>https://trendpulse-live.web.app/?news=motivational-0-694476</loc>
     <news:news>
       <news:publication>
-        <news:name>Harvard Business School Online</news:name>
+        <news:name>The Times of India</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2022-01-20T08:00:00Z</news:publication_date>
-      <news:title>4 Entrepreneur Success Stories to Learn From</news:title>
+      <news:publication_date>2026-05-22T07:00:00Z</news:publication_date>
+      <news:title>Quote of the day by Oracle founder Larry Ellison: “Great achievers are driven, not so much by the pursuit</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=trending-1-199518</loc>
+    <loc>https://trendpulse-live.web.app/?news=trending-1-165583</loc>
     <news:news>
       <news:publication>
-        <news:name>NBC News</news:name>
+        <news:name>ABC7 Los Angeles</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T11:34:05Z</news:publication_date>
-      <news:title>Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock</news:title>
+      <news:publication_date>2026-11-29T20:30:00Z</news:publication_date>
+      <news:title>Live updates: Over 90 aftershocks recorded and more expected after 5.0 quake rattles Manhattan Beach</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=world-1-199518</loc>
+    <loc>https://trendpulse-live.web.app/?news=world-1-905587</loc>
     <news:news>
       <news:publication>
-        <news:name>NBC News</news:name>
+        <news:name>AP News</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T11:34:05Z</news:publication_date>
-      <news:title>Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock</news:title>
+      <news:publication_date>2026-11-29T19:48:00Z</news:publication_date>
+      <news:title>Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=politics-1-669896</loc>
-    <news:news>
-      <news:publication>
-        <news:name>WTOP News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:39:51Z</news:publication_date>
-      <news:title>Shutdown fight, Democratic leadership race and Nvidia hearings await Congress</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=business-1-837689</loc>
+    <loc>https://trendpulse-live.web.app/?news=politics-1-954562</loc>
     <news:news>
       <news:publication>
         <news:name>NPR</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T02:03:19Z</news:publication_date>
-      <news:title>Federal regulators close United Fidelity in biggest U.S. bank closure since 2024</news:title>
+      <news:publication_date>2026-11-29T13:06:20Z</news:publication_date>
+      <news:title>China analyst explains Xi Jinping&#x27;s moves to consolidate power before next year</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=share-market-1-417708</loc>
+    <loc>https://trendpulse-live.web.app/?news=business-1-158170</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Breaking News, Latest News and Videos</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:22:20Z</news:publication_date>
+      <news:title>&#x27;I don&#x27;t think it was&#x27;: House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate - ABC News</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=share-market-1-647627</loc>
     <news:news>
       <news:publication>
         <news:name>TradingView</news:name>
@@ -285,128 +285,128 @@
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=finance-1-915137</loc>
+    <loc>https://trendpulse-live.web.app/?news=finance-1-349275</loc>
     <news:news>
       <news:publication>
-        <news:name>Yahoo Finance</news:name>
+        <news:name>RBC Wealth Management</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-20T07:00:00Z</news:publication_date>
-      <news:title>Bank of America warns Kevin Warsh’s Fed strategy ‘works like a tax on the economy’ — how to protect your money</news:title>
+      <news:publication_date>2026-06-08T17:23:16Z</news:publication_date>
+      <news:title>American economic milestones: A look back at 250 years of U.S. financial history</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=entertainment-1-723671</loc>
+    <loc>https://trendpulse-live.web.app/?news=entertainment-1-399710</loc>
     <news:news>
       <news:publication>
-        <news:name>TMZ</news:name>
+        <news:name>CNBC</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T09:00:03Z</news:publication_date>
-      <news:title>Sexyy Red&#x27;s Team Agrees to Pay $86K to Guard She Blamed for Burglary</news:title>
+      <news:publication_date>2026-11-29T19:48:48Z</news:publication_date>
+      <news:title>&#x27;Hunger Games&#x27; feasts at lackluster Thanksgiving box office</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=sports-1-148474</loc>
+    <loc>https://trendpulse-live.web.app/?news=sports-1-466483</loc>
     <news:news>
       <news:publication>
-        <news:name>Cleveland.com</news:name>
+        <news:name>ESPN</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T20:30:00Z</news:publication_date>
-      <news:title>Ohio State football flipped a rivalry narrative while Michigan was busy trying to start fights — Jimmy Watkins</news:title>
+      <news:publication_date>2026-11-29T18:23:00Z</news:publication_date>
+      <news:title>Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=tech-1-267604</loc>
+    <loc>https://trendpulse-live.web.app/?news=tech-1-38180</loc>
     <news:news>
       <news:publication>
         <news:name>The Verge</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T17:15:00Z</news:publication_date>
-      <news:title>You can get a Pixel 11 Pro for what flagship phones used to cost</news:title>
+      <news:publication_date>2026-11-29T17:17:00Z</news:publication_date>
+      <news:title>These early Cyber Monday gaming laptop deals offer the most GPU for the least money</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=education-1-778747</loc>
+    <loc>https://trendpulse-live.web.app/?news=education-1-571460</loc>
     <news:news>
       <news:publication>
         <news:name>Shiksha.com</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-04-02T07:00:00Z</news:publication_date>
-      <news:title>UPSC NDA 1 Admit Card 2026 Out @upsc.gov.in; Get Direct Hall Ticket Download Link Here</news:title>
+      <news:publication_date>2026-09-04T07:00:00Z</news:publication_date>
+      <news:title>UPSC NDA Admit Card 2026 OUT @upsc.gov.in; Get Direct Hall Ticket Download Link Here</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=competition-1-125945</loc>
+    <loc>https://trendpulse-live.web.app/?news=competition-1-318065</loc>
     <news:news>
       <news:publication>
-        <news:name>Rediff.com</news:name>
+        <news:name>BW Education</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-29T07:00:00Z</news:publication_date>
-      <news:title>10 Important Govt Exams To Prepare For In 2027</news:title>
+      <news:publication_date>2026-11-17T03:47:34Z</news:publication_date>
+      <news:title>West Bengal To Waive Government Job Exam Fees, Relax Age Limit From 2027</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=motivational-1-647485</loc>
+    <loc>https://trendpulse-live.web.app/?news=motivational-1-280958</loc>
     <news:news>
       <news:publication>
-        <news:name>مكتب أبوظبي الإعلامي</news:name>
+        <news:name>ANI News</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2021-07-22T05:36:37Z</news:publication_date>
-      <news:title>Abu Dhabi Youth - Inspiring Stories of Young Achievers</news:title>
+      <news:publication_date>2026-07-09T07:00:00Z</news:publication_date>
+      <news:title>Kautilya Academy Marks 24 Years of Excellence: &#x27;Achievers Inspire Aspirants with Their Success Stories&#x27;</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=trending-2-102629</loc>
+    <loc>https://trendpulse-live.web.app/?news=trending-2-329269</loc>
     <news:news>
       <news:publication>
-        <news:name>ABC7 Los Angeles</news:name>
+        <news:name>The Washington Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T13:26:00Z</news:publication_date>
-      <news:title>Live updates: 5.0 magnitude quake near Manhattan Beach. Over 90 aftershocks rattle SoCal, USGS says</news:title>
+      <news:publication_date>2026-11-29T20:27:43Z</news:publication_date>
+      <news:title>Eisenkot calls off talks to form Israeli government with Netanyahu after meeting</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=world-2-568916</loc>
+    <loc>https://trendpulse-live.web.app/?news=world-2-867721</loc>
     <news:news>
       <news:publication>
-        <news:name>The New York Times</news:name>
+        <news:name>Al Jazeera</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T12:02:03Z</news:publication_date>
-      <news:title>Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis</news:title>
+      <news:publication_date>2026-11-29T10:20:22Z</news:publication_date>
+      <news:title>Philippine families seek justice as Duterte’s ICC trial set to open</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=politics-2-418065</loc>
+    <loc>https://trendpulse-live.web.app/?news=politics-2-540462</loc>
     <news:news>
       <news:publication>
-        <news:name>BBC</news:name>
+        <news:name>Santa Fe New Mexican</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T12:30:02Z</news:publication_date>
-      <news:title>Downing Street shelves plans to strip Lord Mandelson of his peerage</news:title>
+      <news:publication_date>2026-11-28T06:35:00Z</news:publication_date>
+      <news:title>Heinrich faces questions about his political future over energy permitting bill</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=business-2-25524</loc>
+    <loc>https://trendpulse-live.web.app/?news=business-2-566232</loc>
     <news:news>
       <news:publication>
-        <news:name>Fortune</news:name>
+        <news:name>Reuters</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T20:16:00Z</news:publication_date>
-      <news:title>Jensen Huang faces Congress after Trump &#x27;made the deal&#x27; to restore him. Nvidia gave $25 million to his ballroom</news:title>
+      <news:publication_date>2026-11-29T19:13:52Z</news:publication_date>
+      <news:title>OPEC+ fails to make progress on key 2027 decisions as rifts emerge</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=share-market-2-355646</loc>
+    <loc>https://trendpulse-live.web.app/?news=share-market-2-883899</loc>
     <news:news>
       <news:publication>
         <news:name>Moneycontrol.com</news:name>
@@ -417,183 +417,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=finance-2-909763</loc>
+    <loc>https://trendpulse-live.web.app/?news=finance-2-130693</loc>
     <news:news>
       <news:publication>
-        <news:name>Investopedia</news:name>
+        <news:name>Yahoo Finance</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-30T07:00:00Z</news:publication_date>
-      <news:title>Wealth Management Explained: Services, Fees, and Choosing a Manager</news:title>
+      <news:publication_date>2026-08-20T07:00:00Z</news:publication_date>
+      <news:title>Bank of America warns Kevin Warsh’s Fed strategy ‘works like a tax on the economy’ — how to protect your money</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=entertainment-2-183488</loc>
+    <loc>https://trendpulse-live.web.app/?news=entertainment-2-452691</loc>
     <news:news>
       <news:publication>
-        <news:name>Fox News</news:name>
+        <news:name>BBC</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T01:58:23Z</news:publication_date>
-      <news:title>WWE star Charlotte Flair emerges as MVP of Women&#x27;s WarGames match after high-risk moonsault in team&#x27;s win</news:title>
+      <news:publication_date>2026-11-29T21:00:57Z</news:publication_date>
+      <news:title>Harry Styles fan injured after falling from balcony at concert</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=sports-2-739049</loc>
+    <loc>https://trendpulse-live.web.app/?news=sports-2-893945</loc>
     <news:news>
       <news:publication>
-        <news:name>CBS Sports</news:name>
+        <news:name>247Sports</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T05:54:00Z</news:publication_date>
-      <news:title>College football Week 13 overreactions: Kalen DeBoer&#x27;s Alabama honeymoon is officially over</news:title>
+      <news:publication_date>2026-11-29T19:45:33Z</news:publication_date>
+      <news:title>Recruits React: Auburn wins the Iron Bowl</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=tech-2-450942</loc>
+    <loc>https://trendpulse-live.web.app/?news=tech-2-464938</loc>
     <news:news>
       <news:publication>
-        <news:name>HuffPost</news:name>
+        <news:name>MacRumors</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T19:05:36Z</news:publication_date>
-      <news:title>Apple&#x27;s Latest, Greatest Laptop Is The Lowest Price In History For Cyber Week</news:title>
+      <news:publication_date>2026-11-29T18:10:28Z</news:publication_date>
+      <news:title>iPod Nano Can Finally Run iOS</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=education-2-266502</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Shiksha.com</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-03-30T07:00:00Z</news:publication_date>
-      <news:title>NDA 1 Admit Card 2026 Release DATE: Check Exam Schedule Here</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=competition-2-292478</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Adda247</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-14T08:00:00Z</news:publication_date>
-      <news:title>RRB Paramedical Exam Date 2026 Out, Check Exam Date and Schedule</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=motivational-2-605632</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PIB</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2023-08-21T07:00:00Z</news:publication_date>
-      <news:title>HON’BLE PRESIDENT OF INDIA SMT DROUPADI MURMU GRACES THE CELEBRATION OF ‘ASMITA’- AN ARMY WIVES WELFARE ASSOCIATION (AWWA) INITIATIVE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=trending-3-130378</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AP News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T01:41:00Z</news:publication_date>
-      <news:title>EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=world-3-794407</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AP News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T23:43:00Z</news:publication_date>
-      <news:title>Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=politics-3-130827</loc>
-    <news:news>
-      <news:publication>
-        <news:name>KSL</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:56:00Z</news:publication_date>
-      <news:title>Sen. Mike Lee, chief strategist spread debunked claim on social media</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=business-3-901087</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Business Insider</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T22:42:00Z</news:publication_date>
-      <news:title>What smart people are saying about Leopold Aschenbrenner&#x27;s leaked investor letter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=share-market-3-285446</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NSE</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T08:00:00Z</news:publication_date>
-      <news:title>NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News &amp; Updates, Quotes- Nseindia.com</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=finance-3-394393</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Congressional Budget Office (.gov)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-02-11T08:00:00Z</news:publication_date>
-      <news:title>The Budget and Economic Outlook: 2026 to 2036</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=entertainment-3-604859</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Chicago Sun-Times</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:01:00Z</news:publication_date>
-      <news:title>Horoscope for Sunday, November 29, 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=sports-3-878339</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ESPN</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:33:04Z</news:publication_date>
-      <news:title>CFB&#x27;s Rivalry Week remains one of the best on the sports calendar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=tech-3-549509</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Verge</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T18:54:58Z</news:publication_date>
-      <news:title>Samsung is testing a feature that changes the angle of photos you’ve already taken</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://trendpulse-live.web.app/?news=education-3-837317</loc>
+    <loc>https://trendpulse-live.web.app/?news=education-2-710669</loc>
     <news:news>
       <news:publication>
         <news:name>Shiksha.com</news:name>
@@ -604,73 +472,73 @@
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=competition-3-131112</loc>
+    <loc>https://trendpulse-live.web.app/?news=competition-2-720989</loc>
     <news:news>
       <news:publication>
-        <news:name>PW</news:name>
+        <news:name>Telegraph India</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-23T07:00:00Z</news:publication_date>
-      <news:title>Best Government Jobs After Diploma 2026: List &amp; Eligibility</news:title>
+      <news:publication_date>2026-11-16T08:00:00Z</news:publication_date>
+      <news:title>No fees for Bengal government job exams, two-year age relaxation from 2027: CM Suvendu Adhikari</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=motivational-3-504136</loc>
+    <loc>https://trendpulse-live.web.app/?news=motivational-2-912191</loc>
     <news:news>
       <news:publication>
-        <news:name>Rotten Tomatoes</news:name>
+        <news:name>Outlook Business</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2021-12-30T18:30:54Z</news:publication_date>
-      <news:title>25 Most Inspirational Movies: Motivational Movies To Jump Start The New Year</news:title>
+      <news:publication_date>2026-07-10T07:00:00Z</news:publication_date>
+      <news:title>Kautilya Academy Marks 24 Years Of Excellence: ‘Achievers Inspire Aspirants With Their Success Stories’</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=trending-4-619590</loc>
+    <loc>https://trendpulse-live.web.app/?news=trending-3-554588</loc>
     <news:news>
       <news:publication>
-        <news:name>Al Jazeera</news:name>
+        <news:name>NPR</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T04:19:26Z</news:publication_date>
-      <news:title>China insists on ‘reunification’ after Taiwan governing party’s poll gains</news:title>
+      <news:publication_date>2026-11-29T18:18:29Z</news:publication_date>
+      <news:title>Storms expected to affect travel for some as millions head home after Thanksgiving</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=world-4-529027</loc>
+    <loc>https://trendpulse-live.web.app/?news=world-3-740938</loc>
     <news:news>
       <news:publication>
         <news:name>Reuters</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T09:33:35Z</news:publication_date>
-      <news:title>South Korea&#x27;s Lee says North Korea-China summit hard to predict, though desirable</news:title>
+      <news:publication_date>2026-11-29T16:25:43Z</news:publication_date>
+      <news:title>China&#x27;s Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=politics-4-613498</loc>
+    <loc>https://trendpulse-live.web.app/?news=politics-3-630726</loc>
     <news:news>
       <news:publication>
-        <news:name>DW.com</news:name>
+        <news:name>Politico</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T21:04:26Z</news:publication_date>
-      <news:title>India, Denmark adopt five-year action plan to boost ties, focus on elevating Green partnership</news:title>
+      <news:publication_date>2026-11-29T15:53:00Z</news:publication_date>
+      <news:title>Kevin Hassett defends Huang reinstatement</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=business-4-743356</loc>
+    <loc>https://trendpulse-live.web.app/?news=business-3-734719</loc>
     <news:news>
       <news:publication>
-        <news:name>Business Insider</news:name>
+        <news:name>NBC News</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T10:33:00Z</news:publication_date>
-      <news:title>American companies got rich off Chinese households. They&#x27;re shutting the doors.</news:title>
+      <news:publication_date>2026-11-29T20:56:15Z</news:publication_date>
+      <news:title>Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=share-market-4-48544</loc>
+    <loc>https://trendpulse-live.web.app/?news=share-market-3-331479</loc>
     <news:news>
       <news:publication>
         <news:name>INDToday</news:name>
@@ -681,80 +549,212 @@
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=finance-4-107733</loc>
+    <loc>https://trendpulse-live.web.app/?news=finance-3-325610</loc>
     <news:news>
       <news:publication>
-        <news:name>Deloitte</news:name>
+        <news:name>Investopedia</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-05-28T21:50:08Z</news:publication_date>
-      <news:title>2027 Banking and Capital Markets Outlook</news:title>
+      <news:publication_date>2026-08-30T07:00:00Z</news:publication_date>
+      <news:title>Wealth Management Explained: Services, Fees, and Choosing a Manager</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=entertainment-4-662231</loc>
+    <loc>https://trendpulse-live.web.app/?news=entertainment-3-990394</loc>
     <news:news>
       <news:publication>
-        <news:name>Cageside Seats</news:name>
+        <news:name>TMZ</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T23:00:00Z</news:publication_date>
-      <news:title>WWE Survivor Series 2026 results, live match coverage</news:title>
+      <news:publication_date>2026-11-29T19:15:42Z</news:publication_date>
+      <news:title>Russell Brand&#x27;s Wife Reveals He&#x27;s Praying to Birds in Prison in New Update</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=sports-4-452023</loc>
+    <loc>https://trendpulse-live.web.app/?news=sports-3-136984</loc>
     <news:news>
       <news:publication>
-        <news:name>RotoBaller</news:name>
+        <news:name>CBS Sports</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T20:07:00Z</news:publication_date>
-      <news:title>NFL DFS Picks: Running Backs to Target in Week 12 (2026)</news:title>
+      <news:publication_date>2026-11-29T14:42:27Z</news:publication_date>
+      <news:title>Kyle Whittingham downplays concerns over Michigan future after historic loss to rival Ohio State</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=tech-4-634145</loc>
+    <loc>https://trendpulse-live.web.app/?news=tech-3-923381</loc>
     <news:news>
       <news:publication>
-        <news:name>Mashable</news:name>
+        <news:name>CNN</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T03:05:14Z</news:publication_date>
-      <news:title>Wordle today: The answer and hints for November 28, 2026</news:title>
+      <news:publication_date>2026-11-29T17:12:00Z</news:publication_date>
+      <news:title>I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=education-4-955001</loc>
+    <loc>https://trendpulse-live.web.app/?news=education-3-558749</loc>
     <news:news>
       <news:publication>
         <news:name>Shiksha.com</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-03-23T07:00:00Z</news:publication_date>
-      <news:title>UPSC NDA 1 Admit Card 2026 Date: Download Call Letter at upsconline.nic.in</news:title>
+      <news:publication_date>2026-04-02T07:00:00Z</news:publication_date>
+      <news:title>UPSC NDA 1 Admit Card 2026 Out @upsc.gov.in; Get Direct Hall Ticket Download Link Here</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=competition-4-464462</loc>
+    <loc>https://trendpulse-live.web.app/?news=competition-3-612997</loc>
     <news:news>
       <news:publication>
-        <news:name>Adda247</news:name>
+        <news:name>India Today</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-18T08:00:00Z</news:publication_date>
-      <news:title>FCI Recruitment 2026 for 33,566 Expected Vacancies, Check Eligibility and Exam Details</news:title>
+      <news:publication_date>2026-11-17T08:00:00Z</news:publication_date>
+      <news:title>West Bengal to waive government job exam fees, announces CM Suvendu Adhikari</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://trendpulse-live.web.app/?news=motivational-4-174070</loc>
+    <loc>https://trendpulse-live.web.app/?news=motivational-3-309340</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Pioneer</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-06-09T07:00:00Z</news:publication_date>
+      <news:title>Radio Highway Pallel inspires youth through stories of local achievers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=trending-4-984535</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NPR</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:00:00Z</news:publication_date>
+      <news:title>5 ways states could expand voting access after Democrats&#x27; election gains</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=world-4-831574</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Euronews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T11:34:50Z</news:publication_date>
+      <news:title>Pakistan sends troops for Saudi Arabia&#x27;s defence amid Houthi strikes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=politics-4-891256</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Politico</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:00:00Z</news:publication_date>
+      <news:title>Western Australia: The state Canberra keeps in bubblewrap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=business-4-784740</loc>
+    <news:news>
+      <news:publication>
+        <news:name>POLITICO.eu</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:08:00Z</news:publication_date>
+      <news:title>Google halts Belgian data center construction amid permit dispute</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=share-market-4-355665</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Investing.com India</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-24T07:00:00Z</news:publication_date>
+      <news:title>Indian Stocks Slide At Open As Nifty, Sensex Extend Market Weakness</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=finance-4-979100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>CNBC</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-11T07:00:00Z</news:publication_date>
+      <news:title>China&#x27;s wealthy brace for a widening tax net as Beijing closes in</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=entertainment-4-708157</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Page Six</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T19:54:00Z</news:publication_date>
+      <news:title>MGK and Dakota Johnson reach major milestone in relationship during LA outing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=sports-4-835233</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Seattle Times</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:31:15Z</news:publication_date>
+      <news:title>Huskies do their part to muddle playoff picture | Analysis</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=tech-4-690268</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Verge</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T18:30:00Z</news:publication_date>
+      <news:title>Anker’s 100W universal travel charger is down to $60, its lowest price yet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=education-4-792101</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Shiksha.com</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-03-30T07:00:00Z</news:publication_date>
+      <news:title>NDA 1 Admit Card 2026 Release DATE: Check Exam Schedule Here</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=competition-4-288618</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Times of India</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-17T08:00:00Z</news:publication_date>
+      <news:title>West Bengal announces fee waiver, two-year age relaxation for government job aspirants from 2027; targets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://trendpulse-live.web.app/?news=motivational-4-394393</loc>
     <news:news>
       <news:publication>
         <news:name>The Better India</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-04-24T07:00:00Z</news:publication_date>
-      <news:title>The Real Stories Behind 7 of India’s Most Inspiring UPSC Toppers</news:title>
+      <news:publication_date>2026-05-09T07:00:00Z</news:publication_date>
+      <news:title>Born Without One Hand, She Cracked UPSC | Kajal Raju</news:title>
     </news:news>
   </url>
 </urlset>
